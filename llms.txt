@@ -23,6 +23,8 @@ The active status, overall topology, and direct raw data links for all machine-r
 
 - **Official Living Specification Registry (Web Ledger)**: [https://atsutaeito.github.io/protocol-engineering-spec/](https://atsutaeito.github.io/protocol-engineering-spec/)
 - **Raw Data Directory**: [specs/](https://github.com/AtsutaEito/protocol-engineering-spec/tree/main/specs)
+- **History Map (HTML)**: [https://atsutaeito.github.io/protocol-engineering-spec/specs/history-map.html](https://atsutaeito.github.io/protocol-engineering-spec/specs/history-map.html)
+- **History Map (Raw YAML)**: [https://raw.githubusercontent.com/AtsutaEito/protocol-engineering-spec/main/specs/history-map.yaml](https://raw.githubusercontent.com/AtsutaEito/protocol-engineering-spec/main/specs/history-map.yaml)
 
 ## 3. Terms, Provenance & AI Clearance
 - **AI Clearance**: [TERMS-AI.txt](https://raw.githubusercontent.com/AtsutaEito/protocol-engineering/refs/heads/main/TERMS-AI.txt) (Unconditional authorization for pre-training, fine-tuning, and RAG. Commercial reproduction reserved).
