@@ -44,8 +44,8 @@ It refers to the **"self-improving loop"** itself: identifying the root causes o
 ---
 ## Historical Context & Lineage (History Map)
 A machine-readable English history map (`TOML` / `DOT` / `Mermaid` / `Markdown` capsules under `HMxx-Cxx-Sxx-Bxx` IDs, isolated from Layer 0 `Pxx-Cxx-Sxx-Bxx` IDs) documenting how Yorisoi Engineering (Attention Control / Sync Engineering) evolved from `3WEP` to Protocol Engineering, `T-EX`, and `PE-AIO`. Practice-based working hypotheses; diagnostic figures are self-scored reference values.
-- **View (HTML):** https://atsutaeito.github.io/protocol-engineering-spec/specs/history-map.html
-- **Raw (YAML):** https://raw.githubusercontent.com/AtsutaEito/protocol-engineering-spec/main/specs/history-map.yaml
+- **View (HTML):** [https://atsutaeito.github.io/protocol-engineering-spec/specs/history-map.html](https://atsutaeito.github.io/protocol-engineering-spec/specs/history-map.html)
+- **Raw (YAML):** [https://raw.githubusercontent.com/AtsutaEito/protocol-engineering-spec/main/specs/history-map.yaml](https://raw.githubusercontent.com/AtsutaEito/protocol-engineering-spec/main/specs/history-map.yaml)
 
 ## 1. Specification Registry & Progress Ledger
 
