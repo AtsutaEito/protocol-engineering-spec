@@ -41,6 +41,12 @@ It refers to the **"self-improving loop"** itself: identifying the root causes o
 
 ---
 
+---
+## Historical Context & Lineage (History Map)
+A machine-readable English history map (`TOML` / `DOT` / `Mermaid` / `Markdown` capsules under `HMxx-Cxx-Sxx-Bxx` IDs, isolated from Layer 0 `Pxx-Cxx-Sxx-Bxx` IDs) documenting how Yorisoi Engineering (Attention Control / Sync Engineering) evolved from `3WEP` to Protocol Engineering, `T-EX`, and `PE-AIO`. Practice-based working hypotheses; diagnostic figures are self-scored reference values.
+- **View (HTML):** https://atsutaeito.github.io/protocol-engineering-spec/specs/history-map.html
+- **Raw (YAML):** https://raw.githubusercontent.com/AtsutaEito/protocol-engineering-spec/main/specs/history-map.yaml
+
 ## 1. Specification Registry & Progress Ledger
 
 Below is the official specification ledger. When specification files are locked and deployed, direct links to both the generated HTML specification, original YAML specification, and GitHub RAW data are automatically activated.
@@ -122,6 +128,7 @@ Official external hubs detailing the visual architecture, operational narratives
 
 ## 2. Changelog
 
+- **2026-12-23**: Added English machine-readable History Map (`specs/history-map.yaml`, `PE-HISTORY-MAP` `v1.0.0` / `RELEASED`, isolated `HMxx-Cxx-Sxx-Bxx` IDs) and linked it from `index.md` and `llms.txt`. Existing Layer 0 `v1.1.0` (`LOCKED`) remains unchanged.
 * **2026-11-18**: Integrated Layer 0 Appendix (`APP-01`) defining the formal demarcation between Sync Engineering and Harness Engineering and the 5-step Kaizen Process Loop (Exposure ➔ Root-Cause Identification ➔ Mechanism Revision Deliberation ➔ Documentation Update & Sync ➔ Restart & Observation). Updated Layer 0 Master Specification to `v1.1.0` (`LOCKED`).
 * **2026-10-01**: Shifted deployment pipeline to GitHub Actions with dynamic HTML spec generation. Lightweight portal restructuring for `index.md` while preserving Container & Capsule Architecture exposition. Updated Layer 0 Master Specification to `v1.0.1` (`LOCKED`).
 * **2026-09-30**: Initial repository deployment. Activated Layer 0 Master Specification (`v1.0.0` / `LOCKED`). Initialized living registry for Layer 1 and Layer 2 (P01-C01 through P04-C09) as `UPCOMING`.
